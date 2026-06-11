@@ -1,0 +1,7 @@
+{
+  "nodejs": {
+    "nodeVersion": "22",
+    "buildCommand": "npm install && npm run build",
+    "startCommand": "node server/server.mjs"
+  }
+}

@@ -1,0 +1,10 @@
+# Zeabur 部署忽略文件 — 减小上传体积，避免数据覆盖
+node_modules/
+.vite/
+.vite-cache/
+server/data/
+logs/
+release/
+.workbuddy/
+electron/
+*.log
